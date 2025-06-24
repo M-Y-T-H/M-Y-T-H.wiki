@@ -35,7 +35,7 @@ This Wiki is your **knowledge repository** and **navigation guide** to all thing
 
 ---
 
-## Our Ethos
+##  we stand for
 
 At MYTH.OS, we stand for:
 
